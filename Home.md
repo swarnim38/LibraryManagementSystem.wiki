@@ -34,7 +34,7 @@ Before using the Library Management System, ensure that you have set up a MySQL 
 
 ```java
 Copy code
-connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/library", "root", "swarnim");
+connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/library", "root", "<password>");
 ```
 
 ## Functionality
